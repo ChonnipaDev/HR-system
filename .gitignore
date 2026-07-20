@@ -1,0 +1,31 @@
+# .NET build artifacts
+backend/bin/
+backend/obj/
+backend/publish/
+*.user
+
+# Logs
+*.log
+*.err
+*.out
+*.pid
+backend_pub.log
+
+# Local DB (recreated + seeded on startup)
+hr-system.db
+backend/hr-system.db
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# Local tunnel helper (not part of the app)
+ops/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

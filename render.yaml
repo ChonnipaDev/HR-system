@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: hr-system-backend
+    runtime: docker
+    rootDir: backend
+    plan: free
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: Line__ChannelAccessToken
+        sync: false
+      - key: Line__ChannelSecret
+        sync: false
+      - key: Line__FrontendBaseUrl
+        sync: false
+      - key: ConnectionStrings__DefaultConnection
+        value: "Data Source=/data/hr-system.db"

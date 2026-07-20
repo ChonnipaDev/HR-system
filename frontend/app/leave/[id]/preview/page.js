@@ -29,9 +29,8 @@ export default function LeavePreviewPage() {
   }, [id, router]);
 
   useEffect(() => {
-    const base = process.env.NEXT_PUBLIC_API_URL || "";
-    fetch(base + "/api/logo").then((r) => {
-      if (r.ok) setLogoUrl(base + "/api/logo?" + Date.now());
+    fetch("http://localhost:5157/api/logo").then((r) => {
+      if (r.ok) setLogoUrl("http://localhost:5157/api/logo?" + Date.now());
     }).catch(() => {});
   }, []);
 
